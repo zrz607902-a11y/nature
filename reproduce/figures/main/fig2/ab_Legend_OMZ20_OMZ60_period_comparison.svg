@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="669.6775pt" height="78.048pt" viewBox="0 0 669.6775 78.048" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T18:53:11.442339</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 78.048 
+L 669.6775 78.048 
+L 669.6775 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="legend_1">
+    <g id="line2d_1">
+     <path d="M 10.16 38.209312 
+L 26.66 38.209312 
+L 43.16 38.209312 
+" style="fill: none; stroke-dasharray: 8.51,3.68; stroke-dashoffset: 0; stroke: #e85d3f; stroke-width: 2.3"/>
+    </g>
+    <g id="text_1">
+     <text style="font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="51.96" y="42.059312" transform="rotate(-0 51.96 42.059312)">OMZ20, 1980–1985</text>
+    </g>
+    <g id="line2d_2">
+     <path d="M 176.624375 38.209312 
+L 193.124375 38.209312 
+L 209.624375 38.209312 
+" style="fill: none; stroke: #e85d3f; stroke-width: 2.3; stroke-linecap: square"/>
+    </g>
+    <g id="text_2">
+     <text style="font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="218.424375" y="42.059312" transform="rotate(-0 218.424375 42.059312)">OMZ20, 2020–2025</text>
+    </g>
+    <g id="line2d_3">
+     <path d="M 343.08875 38.209312 
+L 359.58875 38.209312 
+L 376.08875 38.209312 
+" style="fill: none; stroke-dasharray: 8.51,3.68; stroke-dashoffset: 0; stroke: #43c6d5; stroke-width: 2.3"/>
+    </g>
+    <g id="text_3">
+     <text style="font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="384.88875" y="42.059312" transform="rotate(-0 384.88875 42.059312)">OMZ60, 1980–1985</text>
+    </g>
+    <g id="line2d_4">
+     <path d="M 509.553125 38.209312 
+L 526.053125 38.209312 
+L 542.553125 38.209312 
+" style="fill: none; stroke: #43c6d5; stroke-width: 2.3; stroke-linecap: square"/>
+    </g>
+    <g id="text_4">
+     <text style="font: 11px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="551.353125" y="42.059312" transform="rotate(-0 551.353125 42.059312)">OMZ60, 2020–2025</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

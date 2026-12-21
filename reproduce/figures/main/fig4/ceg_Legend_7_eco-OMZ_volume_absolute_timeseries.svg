@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="851.4pt" height="114.192pt" viewBox="0 0 851.4 114.192" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-04T22:11:48.201993</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.8.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 114.192 
+L 851.4 114.192 
+L 851.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="text_1">
+    <text style="font: 10px 'DejaVu Serif', 'Bitstream Vera Serif', 'Computer Modern Roman', 'New Century Schoolbook', 'Century Schoolbook L', 'Utopia', 'ITC Bookman', 'Bookman', 'Nimbus Roman No9 L', 'Times New Roman', 'Times', 'Palatino', 'Charter', serif; text-anchor: end" x="835.83" y="96.786765" transform="rotate(-0 835.83 96.786765)">MK significance: * p &lt; 0.05, ** p &lt; 0.01, *** p &lt; 0.001, ns p ≥ 0.05</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_1">
+     <path d="M 46.805 48.021 
+L 62.205 48.021 
+L 77.605 48.021 
+" style="fill: none; stroke: #d62728; stroke-width: 2.8; stroke-linecap: square"/>
+     <defs>
+      <path id="m2e835bc7c8" d="M 0 -3 
+L -3 3 
+L 3 3 
+z
+" style="stroke: #d62728; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#m2e835bc7c8" x="62.205" y="48.021" style="fill: #d62728; stroke: #d62728; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_2">
+     <!-- BET (O$_2$ &lt; 21.8 $μmol$ kg$^{-1}$) -->
+     <g transform="translate(86.405 51.871)">
+      <text>
+       <tspan style="font: 11px 'DejaVu Serif'" x="0 8.083496 16.113281 23.450195 26.946777 31.238281 45.561377 49.057959 58.274756 61.771338 68.769873 75.768408 78.88999 85.888525 116.885107 120.381689 127.047217 145.845508" y="-0.17812500000000142">BET (O &lt; 21.8  kg)</tspan>
+       <tspan style="font: 7.7px 'DejaVu Sans'" x="40.361621 134.193994 140.645752" y="1.6265624999999986 -4.389062500000001 -4.389062500000001">2−1</tspan>
+       <tspan style="font: oblique 11px 'DejaVu Sans'" x="89.385107 96.383643 107.098975 113.828955" y="-0.17812500000000142">μmol</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_2">
+     <path d="M 46.805 65.533344 
+L 62.205 65.533344 
+L 77.605 65.533344 
+" style="fill: none; stroke: #d62728; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_3">
+     <!-- BET trend (-0.33 10$^6$ km$^3$ dec$^{-1}$) *** -->
+     <g transform="translate(86.405 69.383344)">
+      <text>
+       <tspan style="font: 11px 'DejaVu Serif'" x="0 8.083496 16.113281 23.450195 26.946777 31.367188 36.625488 43.135254 50.219727 57.26123 60.757812 65.049316 68.766113 75.764648 79.26123 86.259766 93.258301 96.754883 103.753418 116.056982 119.553564 126.219092 141.954785 145.451367 152.492871 159.002637 176.920068 181.211572 184.708154 190.208154 195.708154" y="-0.06875000000000142">BET trend (-0.33 10 km dec) ***</tspan>
+       <tspan style="font: 7.7px 'DejaVu Sans'" x="110.857227 136.755029 165.268555 171.720313" y="-4.279687500000001">63−1</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_3">
+     <path d="M 307.505 48.021 
+L 322.905 48.021 
+L 338.305 48.021 
+" style="fill: none; stroke: #1f77b4; stroke-width: 2.8; stroke-linecap: square"/>
+     <defs>
+      <path id="m37cd82f2bb" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #1f77b4"/>
+     </defs>
+     <g>
+      <use xlink:href="#m37cd82f2bb" x="322.905" y="48.021" style="fill: #1f77b4; stroke: #1f77b4"/>
+     </g>
+    </g>
+    <g id="text_4">
+     <!-- YFT (O$_2$ &lt; 65.3 $μmol$ kg$^{-1}$) -->
+     <g transform="translate(347.105 51.871)">
+      <text>
+       <tspan style="font: 11px 'DejaVu Serif'" x="0 7.261719 14.894043 22.230957 25.727539 30.019043 44.342139 47.838721 57.055518 60.5521 67.550635 74.54917 78.045752 85.044287 116.040869 119.537451 126.202979 145.00127" y="-0.17812500000000142">YFT (O &lt; 65.3  kg)</tspan>
+       <tspan style="font: 7.7px 'DejaVu Sans'" x="39.142383 133.349756 139.801514" y="1.6265624999999986 -4.389062500000001 -4.389062500000001">2−1</tspan>
+       <tspan style="font: oblique 11px 'DejaVu Sans'" x="88.540869 95.539404 106.254736 112.984717" y="-0.17812500000000142">μmol</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_4">
+     <path d="M 307.505 65.533344 
+L 322.905 65.533344 
+L 338.305 65.533344 
+" style="fill: none; stroke: #1f77b4; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_5">
+     <!-- YFT trend (-0.17 10$^6$ km$^3$ dec$^{-1}$) *** -->
+     <g transform="translate(347.105 69.383344)">
+      <text>
+       <tspan style="font: 11px 'DejaVu Serif'" x="0 7.261719 14.894043 22.230957 25.727539 30.147949 35.40625 41.916016 49.000488 56.041992 59.538574 63.830078 67.546875 74.54541 78.041992 85.040527 92.039062 95.535645 102.53418 114.837744 118.334326 124.999854 140.735547 144.232129 151.273633 157.783398 175.70083 179.992334 183.488916 188.988916 194.488916" y="-0.06875000000000142">YFT trend (-0.17 10 km dec) ***</tspan>
+       <tspan style="font: 7.7px 'DejaVu Sans'" x="109.637988 135.535791 164.049316 170.501074" y="-4.279687500000001">63−1</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_5">
+     <path d="M 566.995 48.021 
+L 582.395 48.021 
+L 597.795 48.021 
+" style="fill: none; stroke: #2ca02c; stroke-width: 2.8; stroke-linecap: square"/>
+     <defs>
+      <path id="m5067849340" d="M -3 3 
+L 3 3 
+L 3 -3 
+L -3 -3 
+z
+" style="stroke: #2ca02c; stroke-linejoin: miter"/>
+     </defs>
+     <g>
+      <use xlink:href="#m5067849340" x="582.395" y="48.021" style="fill: #2ca02c; stroke: #2ca02c; stroke-linejoin: miter"/>
+     </g>
+    </g>
+    <g id="text_6">
+     <!-- SKJ (O$_2$ &lt; 152.3 $μmol$ kg$^{-1}$) -->
+     <g transform="translate(606.595 51.871)">
+      <text>
+       <tspan style="font: 11px 'DejaVu Serif'" x="0 7.535645 15.753418 20.163086 23.659668 27.951172 42.274268 45.77085 54.987646 58.484229 65.482764 72.481299 79.479834 82.976416 89.974951 120.971533 124.468115 131.133643 149.931934" y="-0.17812500000000142">SKJ (O &lt; 152.3  kg)</tspan>
+       <tspan style="font: 7.7px 'DejaVu Sans'" x="37.074512 138.28042 144.732178" y="1.6265624999999986 -4.389062500000001 -4.389062500000001">2−1</tspan>
+       <tspan style="font: oblique 11px 'DejaVu Sans'" x="93.471533 100.470068 111.1854 117.915381" y="-0.17812500000000142">μmol</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="line2d_6">
+     <path d="M 566.995 66.061 
+L 582.395 66.061 
+L 597.795 66.061 
+" style="fill: none; stroke: #2ca02c; stroke-width: 2.2; stroke-linecap: square"/>
+    </g>
+    <g id="text_7">
+     <!-- SKJ trend (-0.08 10$^6$ km$^3$ dec$^{-1}$) *** -->
+     <g transform="translate(606.595 69.911)">
+      <text>
+       <tspan style="font: 11px 'DejaVu Serif'" x="0 7.535645 15.753418 20.163086 23.659668 28.080078 33.338379 39.848145 46.932617 53.974121 57.470703 61.762207 65.479004 72.477539 75.974121 82.972656 89.971191 93.467773 100.466309 112.769873 116.266455 122.931982 138.667676 142.164258 149.205762 155.715527 173.632959 177.924463 181.421045 186.921045 192.421045" y="-0.06875000000000142">SKJ trend (-0.08 10 km dec) ***</tspan>
+       <tspan style="font: 7.7px 'DejaVu Sans'" x="107.570117 133.46792 161.981445 168.433203" y="-4.279687500000001">63−1</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
